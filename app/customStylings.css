@@ -1,0 +1,12 @@
+/* custom stylings */
+.who-we-are-paragraph {
+  max-width: 40ch;
+  margin-inline: auto;
+}
+.who-we-are-paragraph-2 {
+  max-width: 35ch;
+  margin-inline: auto;
+}
+.hero-image-container {
+  min-height: 570px;
+}
